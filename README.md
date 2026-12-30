@@ -4,6 +4,8 @@
 
 A modern IMAP/SMTP mail client for Deepin Linux, written in Python with Qt 5 (PyQt5).
 
+![Nuntia main window](nuntia-main.png)
+
 ## Features
 
 ### Mail
